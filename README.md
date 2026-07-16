@@ -1,3 +1,6 @@
+<img width="1323" height="733" alt="WhatsApp Image 2026-07-14 at 20 04 39" src="https://github.com/user-attachments/assets/70f6bd41-7f66-4633-993c-eb2f22355be1" />
+
+
 # 🏥 Hospital No-Show Analysis — Power BI Dashboard
 
 > An interactive Power BI dashboard analyzing patient appointment no-shows to uncover trends, reduce missed appointments, and improve hospital resource planning.
